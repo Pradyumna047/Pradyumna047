@@ -88,13 +88,13 @@ class Pradyumna:
 ## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pradyumna047&theme=tokyonight" width="100%" alt="Contribution graph"/>
+  <img src="https://ghchart.rshah.org/22d3ee/Pradyumna047" width="100%" alt="Contribution heatmap"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pradyumna047&theme=tokyonight" height="165" alt="GitHub stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pradyumna047&theme=tokyonight" height="165" alt="Repos per language"/>
-  <img src="https://streak-stats.demolab.com?user=Pradyumna047&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pradyumna047&theme=tokyonight" height="150" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pradyumna047&theme=tokyonight" height="150" alt="Repos per language"/>
+  <img src="https://streak-stats.demolab.com?user=Pradyumna047&theme=tokyonight&hide_border=true" height="150" alt="GitHub streak"/>
 </p>
 
 <p align="center">
