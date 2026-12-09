@@ -20,7 +20,7 @@
 
 ## 👋 About me
 
-<img align="right" width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pradyumna047&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
+<img align="right" width="300" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pradyumna047&theme=tokyonight" alt="Top languages"/>
 
 I'm a **Data Engineer with ~4 years of experience** designing and optimizing end-to-end **ETL pipelines** across on-prem and cloud (**GCP**) environments.
 
@@ -100,12 +100,12 @@ Good ML and AI start with clean, trustworthy data, and that's the part I build:
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Pradyumna047&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pradyumna047&theme=tokyonight" alt="GitHub stats"/>
   <img height="170" src="https://streak-stats.demolab.com?user=Pradyumna047&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pradyumna047&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="95%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pradyumna047&theme=tokyonight" alt="Contribution activity graph" width="95%"/>
 </p>
 
 ---
