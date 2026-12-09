@@ -1,122 +1,117 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<!-- ════════════════════════════ HERO ════════════════════════════ -->
+<a href="https://portfolio-gamma-teal-22.vercel.app">
+  <img src="assets/hero.svg" alt="Pradyumna Shetty: Data Engineer, ML, GenAI. An animated pipeline flows from Sources through Pipelines, Lakehouse and Models to GenAI." width="100%"/>
+</a>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Pradyumna%20Shetty&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineer%20%E2%80%A2%20ML%20%E2%80%A2%20GenAI&descSize=20&descAlignY=58&animation=fadeIn" alt="Pradyumna Shetty: Data Engineer, ML, GenAI" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+reliable+ETL+pipelines+on+GCP;Lakehouses+with+Databricks+%2B+dbt;From+raw+data+to+ML+models;Shipping+GenAI+agents+with+Gemini+%2B+ADK;Good+AI+starts+with+good+data." alt="Typing animation listing focus areas"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Pradyumna047">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+reliable+ETL+pipelines+on+GCP+%E2%98%81%EF%B8%8F;Lakehouses+with+Databricks+and+dbt+%F0%9F%8F%97%EF%B8%8F;From+raw+data+to+ML+models+%F0%9F%93%88;Shipping+GenAI+agents+with+Gemini+%2B+ADK+%F0%9F%A4%96" alt="Typing animation listing focus areas"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://portfolio-gamma-teal-22.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://portfolio-gamma-teal-22.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/pradyumna-shetty-534a14132/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/Based%20in-Germany-DD0000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Germany"/>
-  <img src="https://komarev.com/ghpvc/?username=Pradyumna047&style=for-the-badge&color=2C5364&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Based%20in-Germany-3b0764?style=for-the-badge&logo=googlemaps&logoColor=F472B6" alt="Based in Germany"/>
+  <img src="https://komarev.com/ghpvc/?username=Pradyumna047&style=for-the-badge&color=0b1020&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 👋 About me
 
-<img align="right" width="300" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pradyumna047&theme=tokyonight" alt="Top languages"/>
+```python
+class Pradyumna:
+    role       = "Data Engineer"
+    experience = "~4 years"
+    based_in   = "Germany"
 
-I'm a **Data Engineer with ~4 years of experience** designing and optimizing end-to-end **ETL pipelines** across on-prem and cloud (**GCP**) environments.
+    stack = {
+        "cloud": ["GCP", "BigQuery", "Cloud Run", "Databricks"],
+        "data":  ["dbt", "PySpark", "DuckDB", "Unity Catalog", "Power BI"],
+        "ml":    ["forecasting", "churn analytics", "fraud detection"],
+        "genai": ["Gemini", "Google ADK", "RAG", "MCP"],
+    }
 
-Good ML and AI start with clean, trustworthy data, and that's the part I build:
+    def philosophy(self):
+        return "Good AI starts with good data."
+```
 
-- 🏗️ **Data engineering:** lakehouses, dbt models, PySpark pipelines, data-quality gates
-- 📈 **Machine learning:** forecasting, churn and fraud analytics, from feature to model
-- 🤖 **GenAI and agents:** RAG, Gemini, Google ADK, MCP tools wired into BigQuery
-- 🚢 **Shipping:** taking LLM apps from notebook to deployed service on Cloud Run
-
-<br clear="right"/>
-
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <b>Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,html" alt="Python, TypeScript, JavaScript, HTML"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" height="48" alt="SQL"/>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,gcp,git,github,githubactions,vercel,latex,vscode&perline=11&theme=dark" alt="Python, TypeScript, JavaScript, HTML, GCP, Git, GitHub, GitHub Actions, Vercel, LaTeX, VS Code"/>
 </p>
 
 <p align="center">
-  <b>Data engineering</b><br/><br/>
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt"/>
   <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
   <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB"/>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-</p>
-
-<p align="center">
-  <b>ML and GenAI</b><br/><br/>
+  <br/>
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/Google%20ADK-34A853?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK"/>
   <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge&logo=semanticweb&logoColor=white" alt="RAG"/>
   <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud Run"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured projects
 
-### 🏗️ Data engineering
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🏞️ **[Telco Lakehouse](https://github.com/Pradyumna047/Telco_Lakehouse)** | Lakehouse for a simulated mobile operator: Auto Loader ingestion, Lakeflow pipelines, an SCD2 customer dimension, PII masking and a data-quality gate, deployed with Asset Bundles and CI | `Databricks` `Unity Catalog` `Python` |
-| 🛒 **[E-commerce Churn Analytics](https://github.com/Pradyumna047/Ecommerce-churn-analytics)** | End-to-end churn analytics pipeline, from raw data to dashboard | `PySpark` `dbt` `DuckDB` `Power BI` |
-| 🧙 **[DBT Wizard](https://github.com/Pradyumna047/DBT_Wizard)** | Retail analytics transformations: staging models, dimensional marts and data-quality tests | `dbt` `SQL` |
-
-### 📈 Machine learning
-
-| Project | What it does | Stack |
-|---|---|---|
-| 📦 **[Demand Forecasting](https://github.com/Pradyumna047/demand_forecasting_project)** | Modular retail demand forecasting pipeline comparing SARIMA with Random Forest on real Kaggle data | `Python` `SARIMA` `Random Forest` |
-| 🕵️ **[Fraud Detection](https://github.com/Pradyumna047/Fraud_detection)** | Fraud detection analysis and modeling | `Python` `Jupyter` |
-
-### 🤖 GenAI and agents
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🔎 **[ADK BigQuery MCP Agent](https://github.com/Pradyumna047/adk-bigquery-mcp-agent)** | Agent on Google's agent stack, querying BigQuery through MCP tools | `Google ADK` `BigQuery` `MCP` |
-| 🏛️ **[Yojana Setu](https://github.com/Pradyumna047/yojana-setu)** | Conversational assistant that matches citizens to the welfare schemes they actually qualify for, checked against real eligibility rules | `Python` `LLM` |
-| 🧾 **[Tax Easy](https://github.com/Pradyumna047/Tax_easy)** | AI assistant that makes German taxation easy, fun and informative | `Python` `LLM` |
-| ☕ **[RAG AI Barista](https://github.com/Pradyumna047/RAG_AI_Barista-agent)** | RAG-grounded barista agent with a Streamlit UI, deployed to Cloud Run | `ADK` `Gemini` `Streamlit` `Cloud Run` |
-| 📔 **[Personal Gemini Journal](https://github.com/Pradyumna047/personal-gemini-journal)** | Privacy-first journaling app: Google sign-in, multi-turn Gemini chat, and entries titled and summarized automatically | `TypeScript` `Gemini` |
-| 🎯 **[Career Ops](https://github.com/Pradyumna047/Career-Ops)** | Scans for data engineering roles and sends a push alert, then tailors a LaTeX CV to the posting and checks it for keywords | `JavaScript` `LaTeX` `Automation` |
-
----
-
-## 📊 GitHub stats
-
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pradyumna047&theme=tokyonight" alt="GitHub stats"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=Pradyumna047&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <a href="https://github.com/Pradyumna047/Telco_Lakehouse"><img src="assets/cards/telco-lakehouse.svg" width="49%" alt="Telco Lakehouse"/></a>
+  <a href="https://github.com/Pradyumna047/Ecommerce-churn-analytics"><img src="assets/cards/churn-analytics.svg" width="49%" alt="E-commerce Churn Analytics"/></a>
+  <a href="https://github.com/Pradyumna047/DBT_Wizard"><img src="assets/cards/dbt-wizard.svg" width="49%" alt="DBT Wizard"/></a>
+  <a href="https://github.com/Pradyumna047/demand_forecasting_project"><img src="assets/cards/demand-forecasting.svg" width="49%" alt="Demand Forecasting"/></a>
+  <a href="https://github.com/Pradyumna047/adk-bigquery-mcp-agent"><img src="assets/cards/adk-bigquery-agent.svg" width="49%" alt="ADK BigQuery MCP Agent"/></a>
+  <a href="https://github.com/Pradyumna047/yojana-setu"><img src="assets/cards/yojana-setu.svg" width="49%" alt="Yojana Setu"/></a>
+  <a href="https://github.com/Pradyumna047/Tax_easy"><img src="assets/cards/tax-easy.svg" width="49%" alt="Tax Easy"/></a>
+  <a href="https://github.com/Pradyumna047/RAG_AI_Barista-agent"><img src="assets/cards/rag-barista.svg" width="49%" alt="RAG AI Barista"/></a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pradyumna047&theme=tokyonight" alt="Contribution activity graph" width="95%"/>
+  <b>More:</b>&nbsp;
+  <a href="https://github.com/Pradyumna047/personal-gemini-journal"><img src="https://img.shields.io/badge/📔_Personal_Gemini_Journal-2a0b3d?style=flat-square" alt="Personal Gemini Journal"/></a>
+  <a href="https://github.com/Pradyumna047/Career-Ops"><img src="https://img.shields.io/badge/🎯_Career_Ops-2a0b3d?style=flat-square" alt="Career Ops"/></a>
+  <a href="https://github.com/Pradyumna047/Fraud_detection"><img src="https://img.shields.io/badge/🕵️_Fraud_Detection-2a1704?style=flat-square" alt="Fraud Detection"/></a>
+  <a href="https://github.com/Pradyumna047/smart_doc_analyzer"><img src="https://img.shields.io/badge/📄_Smart_Doc_Analyzer-2a0b3d?style=flat-square" alt="Smart Doc Analyzer"/></a>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🤝 Let's connect
+## 📊 GitHub activity
 
 <p align="center">
-  I'm always up for a conversation about <b>data platforms</b>, <b>ML pipelines</b> or <b>LLM apps</b>.<br/>
-  Find me on <a href="https://www.linkedin.com/in/pradyumna-shetty-534a14132/">LinkedIn</a> or take a look at my <a href="https://portfolio-gamma-teal-22.vercel.app">portfolio</a>.
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pradyumna047&theme=tokyonight" width="100%" alt="Contribution graph"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" alt="" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pradyumna047&theme=tokyonight" height="165" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pradyumna047&theme=tokyonight" height="165" alt="Repos per language"/>
+  <img src="https://streak-stats.demolab.com?user=Pradyumna047&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pradyumna047/Pradyumna047/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pradyumna047/Pradyumna047/output/snake-light.svg"/>
+    <img src="https://raw.githubusercontent.com/Pradyumna047/Pradyumna047/output/snake-dark.svg" alt="A snake eating the contribution graph" width="100%"/>
+  </picture>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h2 align="center">🤝 Let's build something with data</h2>
+
+<p align="center">
+  Always happy to talk about <b>data platforms</b>, <b>ML pipelines</b> or <b>LLM apps</b>.<br/>
+  Reach out on <a href="https://www.linkedin.com/in/pradyumna-shetty-534a14132/">LinkedIn</a> or explore my <a href="https://portfolio-gamma-teal-22.vercel.app">portfolio</a>.
+</p>
+
+<img src="assets/footer.svg" width="100%" alt=""/>
